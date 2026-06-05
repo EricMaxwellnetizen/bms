@@ -1,0 +1,66 @@
+2026-03-13 11:50:57,715 - INFO - Bank upserted successfully: B001
+2026-03-13 11:58:37,098 - INFO - Bank upserted successfully: B001
+2026-03-13 12:00:36,378 - INFO - Bank upserted successfully: B001
+2026-03-13 12:00:36,576 - INFO - Account saved: ABC1234567
+2026-03-13 12:00:36,672 - INFO - Account saved: DEF2345678
+2026-03-13 12:00:36,769 - INFO - Account saved: GHI3456789
+2026-03-13 12:00:36,770 - WARNING - Skipped invalid row 5: Invalid account_id format
+2026-03-13 12:00:36,770 - INFO - Accounts load completed. loaded=3 skipped=1
+2026-03-13 12:00:37,037 - INFO - Balance updated for ABC1234567. old=1500.00, delta=-500.00, new=1000.00
+2026-03-13 12:00:37,071 - INFO - Accounts PDF report generated successfully: accounts_report.pdf
+2026-03-13 12:03:07,496 - INFO - Bank upserted successfully: B001
+2026-03-13 12:03:07,621 - INFO - Account saved: ABC1234567
+2026-03-13 12:03:07,666 - INFO - Account saved: DEF2345678
+2026-03-13 12:03:07,696 - INFO - Account saved: GHI3456789
+2026-03-13 12:03:07,697 - WARNING - Skipped invalid row 5: Invalid account_id format
+2026-03-13 12:03:07,697 - INFO - Accounts load completed. loaded=3 skipped=1
+2026-03-13 12:03:07,845 - INFO - Balance updated for ABC1234567. old=1500.00, delta=-500.00, new=1000.00
+2026-03-13 12:03:07,884 - INFO - Accounts PDF report generated successfully: accounts_report.pdf
+2026-03-13 12:09:50,674 - INFO - Bank upserted successfully: B001
+2026-03-13 12:09:50,810 - INFO - Account saved: ABC1234567
+2026-03-13 12:09:50,854 - INFO - Account saved: DEF2345678
+2026-03-13 12:09:50,896 - INFO - Account saved: GHI3456789
+2026-03-13 12:09:50,896 - WARNING - Skipped invalid row 5: Invalid account_id format
+2026-03-13 12:09:50,897 - INFO - Accounts load completed. loaded=3 skipped=1
+2026-03-13 12:09:51,148 - INFO - Balance updated for ABC1234567. old=1500.00, delta=-500.00, new=1000.00
+2026-03-13 12:09:51,273 - INFO - Accounts PDF report generated successfully: accounts_report.pdf
+2026-03-13 12:10:22,441 - INFO - Bank upserted successfully: B001
+2026-03-13 12:10:22,563 - INFO - Account saved: ABC1234567
+2026-03-13 12:10:22,585 - INFO - Account saved: DEF2345678
+2026-03-13 12:10:22,610 - INFO - Account saved: GHI3456789
+2026-03-13 12:10:22,611 - WARNING - Skipped invalid row 5: Invalid account_id format
+2026-03-13 12:10:22,611 - INFO - Accounts load completed. loaded=3 skipped=1
+2026-03-13 12:10:22,793 - INFO - Balance updated for ABC1234567. old=1500.00, delta=-500.00, new=1000.00
+2026-03-13 12:10:22,828 - INFO - Accounts PDF report generated successfully: accounts_report.pdf
+2026-03-13 12:11:33,888 - INFO - Bank upserted successfully: B001
+2026-03-13 12:11:34,013 - INFO - Account saved: ABC1234567
+2026-03-13 12:11:34,062 - INFO - Account saved: DEF2345678
+2026-03-13 12:11:34,107 - INFO - Account saved: GHI3456789
+2026-03-13 12:11:34,107 - WARNING - Skipped invalid row 5: Invalid account_id format
+2026-03-13 12:11:34,108 - INFO - Accounts load completed. loaded=3 skipped=1
+2026-03-13 12:11:34,329 - INFO - Balance updated for ABC1234567. old=1500.00, delta=-500.00, new=1000.00
+2026-03-13 12:11:34,388 - INFO - Accounts PDF report generated successfully: accounts_report.pdf
+2026-03-13 12:12:19,149 - INFO - Bank upserted successfully: B001
+2026-03-13 12:12:19,277 - INFO - Account saved: ABC1234567
+2026-03-13 12:12:19,318 - INFO - Account saved: DEF2345678
+2026-03-13 12:12:19,365 - INFO - Account saved: GHI3456789
+2026-03-13 12:12:19,366 - WARNING - Skipped invalid row 5: Invalid account_id format
+2026-03-13 12:12:19,366 - INFO - Accounts load completed. loaded=3 skipped=1
+2026-03-13 12:12:19,544 - INFO - Balance updated for ABC1234567. old=1500.00, delta=-500.00, new=1000.00
+2026-03-13 12:12:19,599 - INFO - Accounts PDF report generated successfully: accounts_report.pdf
+2026-03-13 12:14:25,948 - INFO - Bank upserted successfully: B001
+2026-03-13 12:14:26,073 - INFO - Account saved: ABC1234567
+2026-03-13 12:14:26,118 - INFO - Account saved: DEF2345678
+2026-03-13 12:14:26,146 - INFO - Account saved: GHI3456789
+2026-03-13 12:14:26,146 - WARNING - Skipped invalid row 5: Invalid account_id format
+2026-03-13 12:14:26,147 - INFO - Accounts load completed. loaded=3 skipped=1
+2026-03-13 12:14:26,330 - INFO - Balance updated for ABC1234567. old=1500.00, delta=-500.00, new=1000.00
+2026-03-13 12:14:26,365 - INFO - Accounts PDF report generated successfully: accounts_report.pdf
+2026-03-13 12:24:51,877 - INFO - Bank upserted successfully: B001
+2026-03-13 12:24:52,008 - INFO - Account saved: ABC1234567
+2026-03-13 12:24:52,046 - INFO - Account saved: DEF2345678
+2026-03-13 12:24:52,080 - INFO - Account saved: GHI3456789
+2026-03-13 12:24:52,080 - WARNING - Skipped invalid row 5: Invalid account_id format
+2026-03-13 12:24:52,080 - INFO - Accounts load completed. loaded=3 skipped=1
+2026-03-13 12:24:52,165 - ERROR - Balance update failed: Insufficient funds for account ABC1234567. Current: 1500.0, Requested change: -50000
+2026-03-13 12:24:52,192 - INFO - Accounts PDF report generated successfully: accounts_report.pdf
